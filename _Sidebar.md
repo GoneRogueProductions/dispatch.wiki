@@ -1,2 +1,2 @@
 ## Welcome
-<a href="
+<a href="https://github.com/GoneRogueProductions/dispatch/wiki">Home</a>
